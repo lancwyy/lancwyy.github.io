@@ -607,6 +607,10 @@ li + li {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
+.evaluation-grid.single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .evaluation-grid article {
   min-height: 180px;
   padding: 22px;
