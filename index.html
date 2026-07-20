@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI System Engineering Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#research" aria-label="AI System Engineering Lab home">
+      <span class="brand-mark">AI</span>
+      <span>
+        <strong>AI System Engineering Lab</strong>
+        <small>National Taiwan Ocean University</small>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#research" data-page-link="research">Research</a>
+      <a href="#members" data-page-link="members">Lab Members</a>
+      <a href="#publication" data-page-link="publication">Publication</a>
+      <a href="#teaching" data-page-link="teaching">Teaching</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="research" class="page is-active" data-page="research">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Research</p>
+          <h1>Building deployable intelligent systems for real-world industry applications.</h1>
+          <p class="hero-lede">
+            Our laboratory is dedicated to AI System Engineering, bridging cutting-edge algorithms
+            and practical systems that are trustworthy, efficient, and industry-ready.
+          </p>
+        </div>
+        <div class="hero-visual" aria-label="Animated AI system network">
+          <canvas id="networkCanvas"></canvas>
+          <div class="visual-label">
+            <strong>Trustworthy AI Systems</strong>
+            <span>Explainable, deployable, scalable, governable</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="content-band">
+        <div class="section-heading">
+          <p class="eyebrow">Vision</p>
+          <h2>Four dimensions of system development</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Explainability</h3>
+            <p>Ensuring transparency in decision-making.</p>
+          </article>
+          <article>
+            <h3>Deployability</h3>
+            <p>Enabling robust and practical system rollout.</p>
+          </article>
+          <article>
+            <h3>Scalability</h3>
+            <p>Supporting growth and large-scale applications.</p>
+          </article>
+          <article>
+            <h3>Governability</h3>
+            <p>Embedding governance and accountability into autonomous systems.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-band muted">
+        <div class="section-heading">
+          <p class="eyebrow">Topics</p>
+          <h2>Research directions</h2>
+        </div>
+        <div class="topic-grid">
+          <article>
+            <span class="topic-number">01</span>
+            <h3>Generative AI System Engineering</h3>
+            <ul>
+              <li>Agent workflow optimization based on preferences, resources, and urgency.</li>
+              <li>Autonomous agent governance for compliance and accountability.</li>
+              <li>Lifecycle management with drift detection, collaboration, and evaluation.</li>
+              <li>LLM fine-tuning, RAG optimization, compression, and distillation.</li>
+            </ul>
+          </article>
+          <article>
+            <span class="topic-number">02</span>
+            <h3>High-Performance Cloud Architecture</h3>
+            <ul>
+              <li>Distributed training and inference frameworks.</li>
+              <li>Efficient resource scheduling for large-scale AI workloads.</li>
+              <li>Cloud-native integration for scalable deployments.</li>
+            </ul>
+          </article>
+          <article>
+            <span class="topic-number">03</span>
+            <h3>Explainable Machine Learning</h3>
+            <ul>
+              <li>Addressing transparency challenges in imbalanced datasets.</li>
+              <li>Building explainability frameworks to enhance trust in AI systems.</li>
+            </ul>
+          </article>
+          <article>
+            <span class="topic-number">04</span>
+            <h3>Data Governance and Privacy</h3>
+            <ul>
+              <li>Differential privacy techniques for secure data handling.</li>
+              <li>Defense against prompt injection and adversarial attacks.</li>
+              <li>Hallucination monitoring and mitigation.</li>
+              <li>AI governance model design for transparency and trust.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section id="members" class="page" data-page="members">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Lab Members</p>
+          <h1>People</h1>
+        </div>
+        <div class="members-grid">
+          <article class="profile-card principal">
+            <div class="avatar" aria-hidden="true">CL</div>
+            <div>
+              <p class="eyebrow">Principal Investigator</p>
+              <h2>藍啟維 Ci-Wei Lan</h2>
+              <p>Ph.D., National Central University, Taiwan, R.O.C.</p>
+              <a href="mailto:lancwyy@gmail.com">lancwyy@gmail.com</a>
+            </div>
+          </article>
+          <article class="info-panel">
+            <h2>Expertise</h2>
+            <p>
+              Big Data Analytics and Engineering, AI and Computational Intelligence,
+              Cloud Architecture and Engineering, Software Engineering.
+            </p>
+          </article>
+          <article class="info-panel">
+            <h2>Students</h2>
+            <div class="timeline-item">
+              <strong>2026 Master</strong>
+              <span>To be updated after finalization</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publication" class="page" data-page="publication">
+      <div class="page-shell wide">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Publication</p>
+            <h1>Selected academic outputs</h1>
+          </div>
+          <div class="filter-group" aria-label="Publication filters">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="journal">Journals</button>
+            <button class="filter-button" type="button" data-filter="conference">Conferences</button>
+            <button class="filter-button" type="button" data-filter="book">Books</button>
+            <button class="filter-button" type="button" data-filter="patent">Patents</button>
+          </div>
+        </div>
+
+        <div class="publication-grid">
+          <article class="publication-section" data-category="journal">
+            <h2>Journal Papers</h2>
+            <ol>
+              <li>S. Yang, B. Lan, B. Wu and A. Chang, "Context Aware Service Oriented Architecture for Web based Education," <em>Advanced Technology for Learning</em>, Vol. 2, No. 4, 2005, pp. 216-222.</li>
+              <li>S. Yang, J. Hsieh, B. Lan and J.-Y. Chung, "Composition and Evaluation of Trustworthy Web Services," <em>International Journal of Web and Grid Services</em>, Vol. 2, No. 1, 2006, pp. 5-24. (EI)</li>
+              <li>S. Yang, B. Lan, J. Hsieh and J.-Y. Chung, "Trustworthy Web Services: An Experience-Based Model for Trustworthiness Evaluation," <em>International Journal of Information Security and Privacy</em>, Vol. 1, No. 1, 2007, pp. 1-17.</li>
+              <li>S. Yang, J. Zhang and B. Lan, "Service Level Agreement-Based QoS Analysis for Web Services Discovery and Composition," <em>International Journal of Internet and Enterprise Management</em>, Vol. 5, No. 1, 2007, pp. 39-58.</li>
+              <li>S. Yang, B. Lan and J.-Y. Chung, "Trustworthy Service-Oriented Business Process Integration," <em>International Journal of Simulation and Process Modeling</em>, Vol. 3, No. 1/2, 2007, pp. 6-17. (EI)</li>
+              <li>A. Huang, C.-W. Lan and S. Yang, "An Optimal QoS-Based Web Service Selection Scheme," <em>Information Sciences</em>, Vol. 179, Issue 19, 2009, pp. 3309-3322. (SCIE)</li>
+              <li>S.-P. Ma, C.-W. Lan and C.-H. Li, "Contextual Service Discovery Using Term Expansion and Binding Coverage Analysis," <em>Future Generation Computer Systems</em>, Vol. 48, 2015, pp. 73-81. (SCIE)</li>
+              <li>S.-P. Ma, C.-Y. Fan, Y. Chuang, I.-H. Liu, C.-W. Lan, "Graph-based and scenario-driven microservice analysis, retrieval, and testing," <em>Future Generation Computer Systems</em>, Vol. 100, 2019, pp. 724-735. (SCIE)</li>
+              <li>Y.-H. Lee, C.-P. Wei, P. Hu, T.-H. Cheng, C.-W. Lan, "Small Clues Tell: a Collaborative Expansion Approach for Effective Content-Based Recommendations," <em>Journal of Organizational Computing and Electronic Commerce</em>, Vol. 30, Issue 2, 2020, pp. 111-128. (SCIE)</li>
+            </ol>
+          </article>
+
+          <article class="publication-section" data-category="conference">
+            <h2>Conference / Workshop Papers</h2>
+            <ol>
+              <li>S. Yang, B. Lan, B. Wu and A. Chang, "Context Aware Service Oriented Architecture for Web based Education," in Proc. of IASTED International Conference on Web-based Education, 2005, pp. 261-266.</li>
+              <li>S. Yang, B. Lan and J.-Y. Chung, "A Trustworthy Web Service Framework for Business Process Integration," in Proc. of IEEE WORDS, 2005, pp. 475-489. (EI)</li>
+              <li>S. Yang, B. Lan and J.-Y. Chung, "A New Approach for Context Aware SOA," in Proc. of IEEE EEE, 2005, pp. 438-443. (EI)</li>
+              <li>S. Yang, J. Hsieh, B. Lan and J.-Y. Chung, "Composition and Evaluation of Trustworthy Web Services," in Proc. of IEEE BSN, 2005, pp. 30-37.</li>
+              <li>J.-Y. Chung, S. Yang and B. Lan, "Extending Trust Computing with Service Oriented Architecture," in Proc. of ICTIS, 2005, pp. 399-403.</li>
+              <li>S. Yang, B. Lan and J.-Y. Chung, "Analyses of QoS aware Web services," in Proc. of ICS, 2006, pp. 880-885.</li>
+              <li>Y.-H. Lee, T.-H. Cheng, C.-W. Lan, C.-P. Wei and P. Hu, "Overcoming Small-Size Training Set Problem in Content-Based Recommendation," in Proc. of ICEC, 2009, pp. 99-106.</li>
+              <li>C.-W. Lan, R. Chen, A. Su, A. Huang, S. Yang and J.-Y. Chung, "A Multiple Objectives Optimization Approach for QoS-Based Web Services Compositions," in Proc. of IEEE ICEBE, 2009, pp. 121-128.</li>
+              <li>T.-S. Cheng, C.-W. Lan, C.-P. Wei and Henry Chang, "Cost-Sensitive Learning for Recurrence Prediction of Breast Cancer," in Proc. of PACIS, 2010.</li>
+              <li>C.-W. Lan, Y.-H. Chen, T. Grandison, A. Huang, J.-Y Chung and L.-F. Tseng, "A Privacy Reinforcement Approach against De-identified Dataset," in Proc. of IEEE ICEBE, 2011.</li>
+              <li>H.-Z. Chen, C.-P. Wei, Y.-C. Chen and C.-W Lan, "Integrating heterogeneous prediction models in the cloud," in Proc. of Workshop on E-Business, 2011.</li>
+              <li>Y.-H. Chen and C.-W Lan, "A Verifiable Visual Cryptography Scheme", The Fifth International Conference on Genetic and Evolutionary Computing, 2011.</li>
+              <li>Y.-H. Chen, C.-W Lan and Z.-H. Wang, "A Two-Layer Steganography Scheme Using Sudoku for Digital Images", International Conference on Ubiquitous Intelligence and Computing, 2011.</li>
+              <li>P. Hsueh, C.-W Lan, V. Deng and X. Zhu, "From Clinical Requirement to Personalized Wellness Decision Support," in Proc. of MIE, 2012.</li>
+              <li>P. Hsueh, T. Grandison, L. Zeng, X. Zhu, H. Pai, C.-W Lan, R. Hsiao, and H. Chang, "Privacy Protection for Personal Data Integration and Sharing in Care Coordination Services," in Proc. of IEEE SOLI, 2012.</li>
+              <li>S.-P. Ma, C.-H. Li, Y.-Y. Tsai and C.-W Lan, "Web service discovery using lexical and semantic query expansion," in Proc. of IEEE ICEBE, 2013.</li>
+            </ol>
+          </article>
+
+          <article class="publication-section" data-category="book">
+            <h2>Book Chapters</h2>
+            <ol>
+              <li>J.-Y. Chung, S. Yang and B. Lan, "Extending Trust Computing with Service Oriented Architecture," in <em>Information Assurance and Computer Security</em>, IOS Press, 2006.</li>
+              <li>T. Grandison, P.-y. S. Hsueh, L. Zeng, H. Chang, H. YH Chen, C.-W. Lan, H. Pai, L.-F. Tseng. "Privacy Protection Issues for Healthcare Wellness Clouds" in <em>Privacy Protection Measures and Technologies in Business Organizations</em>, 2010.</li>
+              <li>林福仁, 陳鴻基, 宋同正, 鄧怡莘, 游曉貞, 黃可薰, 黃三益, 藍啟維, "服務科學: 服務系統觀與價值共創論", 2015.</li>
+            </ol>
+          </article>
+
+          <article class="publication-section" data-category="patent">
+            <h2>Patents</h2>
+            <ol>
+              <li>Chen; Ya-Ling, Lan; Ci-Wei, Grandison; Tyrone W, Hsiao; Jen-Hao, Tseng; Li-Feng, Chen; Yi-Hui, "Method and system for preserving privacy of a dataset," USPTO 8812524-B2, 2014.</li>
+              <li>Lan; Ci-Wei, Liu; Wen Zhu, Ni; Dong, Qu; Yiping, Sun; Yu Wei, Xu; Jie, Yue; Li, Zhang; Ting Ting, "Automated intervention to modify driving behaviors," USPTO 9701340-B1, 2017.</li>
+              <li>Hsiao; Jen-Hao, Lan; Ci-Wei, Yeh; Ya-Fan, "Uploading measurement data of non-connected medical measuring devices," USPTO 9916418-B2, 2018.</li>
+              <li>Kung; Norman, Jung; Tao-Hung, Liu; Ching-Chun, Chen; Yu-siang, Lan; Ci-Wei, "Cognitive telephone fraud detection," USPTO 10623557-B2, 2020.</li>
+              <li>Liu; Chih-Hsiung, Lin; Cheng-Fang, Lin; I-Chien, Chang; Chiwen, Lan; Ci-Wei, Hsieh; Tsai-Hsuan, Lin; Kate, Wu; Peter, Chou; Kuo-Liang, "Image-based domain name system," USPTO 10803115-B2, 2020.</li>
+              <li>Chang; Chiwen, Lan; Ci-Wei, Hung; Hao Chun, Hsieh; Tsai-Hsuan, "Selective interactive event tracking based on user interest," USPTO 11163988-B2, 2021.</li>
+              <li>Chou; Kuo-Liang, Lin; Kate, Wu; Peter, Lin; I-Chien, Chang; Chiwen, Lan; Ci-Wei, Hsieh; Tsai-Hsuan, "Personal privacy protocols for sharing media on social media platforms," USPTO 11275864-B2, 2022.</li>
+              <li>Du; Jing, Chao; Tzu-Chen, Lan; Ci-Wei, Yang; Xiang Yu, Zhang; Chao, Hao; Xin Fang, "Wearable medical device for monitoring intravenous injection," USPTO 11298459-B2, 2022.</li>
+              <li>Chao; Tzu-Chen, Liu; Ching-Chun, Lan; Ci-Wei, Jung; Tao-Hung, Chen; Yu-Siang, USPTO 11416766-B2, 2022.</li>
+              <li>Chou; Kuo-Liang, Luo; Min, Wang; Der-Joung, Yang; Xiang Yu, Lan; Ci-Wei, "Dynamically identifying a danger zone for a predicted traffic accident," USPTO 11763677-B2, 2023.</li>
+              <li>Yuan; Zhong Fang, Gao; Chen, Liu; Tong, Kong; De Shuo, Lan; Ci-Wei, He; Rong Fu, "Knowledge graph fusion," USPTO 11783131-B2, 2023.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" class="page" data-page="teaching">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Teaching</p>
+          <h1>Courses</h1>
+        </div>
+        <div class="course-grid">
+          <a class="course-card course-link" href="web-programming-2026.html" target="_blank" rel="noopener">
+            <span>2026 Fall</span>
+            <h2>Introduction to Web Programming</h2>
+          </a>
+          <article class="course-card">
+            <span>2026 Fall</span>
+            <h2>Cloud Computing and Engineering</h2>
+          </article>
+          <article class="course-card">
+            <span>2027 Spring</span>
+            <h2>Cloud Architecture and Technologies</h2>
+          </article>
+          <article class="course-card">
+            <span>2027 Spring</span>
+            <h2>TBD</h2>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>AI System Engineering Lab</p>
+    <p>National Taiwan Ocean University</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
