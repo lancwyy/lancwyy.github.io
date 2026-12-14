@@ -473,7 +473,7 @@ li + li {
   min-height: 210px;
   padding: 26px;
   display: grid;
-  align-content: space-between;
+  align-content: start;
 }
 
 .course-link {
